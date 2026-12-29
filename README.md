@@ -8,6 +8,27 @@ device, and watch WCAG-mapped accessibility issues stream into a local web dashb
 navigate that app. **No changes to the target app's code or build required** — debug or release,
 yours or someone else's, doesn't matter.
 
+## Walkthrough
+
+[![Watch the walkthrough: picking a target, auditing a news app, reading the issues](docs/media/walkthrough-poster.png)](docs/media/walkthrough.mp4)
+
+*1 min 29 s, recorded on a Pixel 6 against a sample news app. Click the image to play
+([`docs/media/walkthrough.mp4`](docs/media/walkthrough.mp4)).*
+
+What the video shows, in order:
+
+1. **Pick the target.** Type part of the app's name in **Search apps** and tap it, or type a
+   package name for system apps.
+2. **Start Auditing.** The accessibility service must already be on (see [Setup](#setup)).
+3. **Use the target app normally.** Switch tabs, open articles, scroll. A red bubble floats over
+   the app with the number of issues found on the current screen.
+4. **Open the A11y Auditor app again and tap View issues.** Findings are grouped by screen, repeats
+   are merged ("seen 8 times"), and each one shows its WCAG criterion, a screenshot with the
+   element highlighted, and a fix for Views and for Compose.
+5. **Use the dashboard for the full report.** Tap **Open dashboard** on the phone, or forward the
+   port and use **Copy laptop URL** on a laptop ([step 3](#3-open-the-dashboard)), then export an
+   HTML or CSV report.
+
 ## How it works
 
 ```
